@@ -1,0 +1,9 @@
+html, body { margin: 0; height: 100%; background: #0b1020; overflow: hidden; font-family: "Trebuchet MS", "Segoe UI", sans-serif; }
+#view { display: block; width: 100vw; height: 100vh; cursor: crosshair; touch-action: none; }
+#touch { position: fixed; inset: 0; pointer-events: none; }
+#stick { position: absolute; left: 28px; bottom: 28px; width: 120px; height: 120px; border-radius: 50%; background: rgba(255,255,255,0.12); border: 2px solid rgba(255,255,255,0.35); pointer-events: auto; }
+#knob { position: absolute; left: 36px; top: 36px; width: 48px; height: 48px; border-radius: 50%; background: rgba(255,236,190,0.75); }
+#touch button { position: absolute; pointer-events: auto; width: 64px; height: 64px; border-radius: 50%; border: 2px solid rgba(255,255,255,0.4); background: rgba(20,24,40,0.55); color: #fff4d6; font-size: 22px; font-weight: bold; }
+#t-act { right: 28px; bottom: 96px; }
+#t-mount { right: 104px; bottom: 36px; }
+#t-map { right: 28px; bottom: 24px; }
